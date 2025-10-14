@@ -1,7 +1,9 @@
-require('dotenv').config();
-const app = require('./app');
-const connectDB = require('./config/database');
-const { logger } = require('./utils/logger');
+import dotenv from 'dotenv';
+import app from './app.js';
+import connectDB from './config/database.js';
+import { logger } from './utils/logger.js';
+
+dotenv.config();
 
 const PORT = process.env.PORT || 3000;
 

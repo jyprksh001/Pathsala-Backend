@@ -1,5 +1,5 @@
-const mongoose = require('mongoose');
-const { logger } = require('../utils/logger');
+import mongoose from 'mongoose';
+import { logger } from '../utils/logger.js';
 
 const connectDB = async () => {
     try {
@@ -29,4 +29,4 @@ mongoose.connection.on('error', (err) => {
     logger.error('MongoDB connection error:', err);
 });
 
-module.exports = connectDB;  // Export as a function
+export default connectDB;  // Export as a function

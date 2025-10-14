@@ -1,4 +1,4 @@
-const winston = require('winston');
+import winston from 'winston'
 
 const logger = winston.createLogger({
     level: 'info',
@@ -79,4 +79,4 @@ const loggerMiddleware = (err, req, res, next) => {
     next();
 };
 
-module.exports = { logger, loggerMiddleware };
+export { logger, loggerMiddleware };

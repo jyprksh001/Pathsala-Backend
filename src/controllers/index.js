@@ -1,10 +1,10 @@
-const express = require('express');
+import express from 'express';
 const router = express.Router();
 
 // Example controller function for handling a GET request
-router.get('/', (req, res) => {
-    res.send('Hello, World!');
-});
+export const homeController = (req, res) => {
+    res.json({ message: 'Welcome to home page' });
+};
 
 // Export the router to be used in the routes
-module.exports = router;
+export default router;
